@@ -1,0 +1,11 @@
+# Données locales, rejets et logs
+03_data_rejets/*.csv
+04_logs/*.log
+04_logs/*.txt
+
+# Archives et exports binaires Talaxie
+02_talaxie_exports/*.zip
+
+# Secrets et variables locales
+.env
+*.local.properties
